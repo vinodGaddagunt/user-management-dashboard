@@ -1,0 +1,34 @@
+.search-filter {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 20px;
+}
+
+.inner-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.search-filter input[type="text"] {
+  padding: 10px;
+  width: 400px;
+}
+
+.filter-popup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.filter-popup input {
+  padding: 5px;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 5px;
+}
